@@ -833,6 +833,7 @@ async function showAuthenticated(user) {
   document.querySelectorAll('[data-action="delete"]').forEach(b=>{b.disabled=false;b.title="Excluir com confirmação e verificação de pagamentos";});
   document.querySelectorAll('[data-action="edit"]').forEach(b=>{b.disabled=false;b.title="Editar cliente e renegociação no Supabase";});
 const postBtn=$("postBtn");
+  console.log("CHEGOU NA LIBERAÇÃO DO BOTÃO");
 if(postBtn){
   postBtn.disabled=false;
   postBtn.title="Publicar mensagem no mural da equipe";
